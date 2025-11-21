@@ -1,0 +1,103 @@
+.explore-middle-section {
+	/* position: fixed; */
+	/* top: 0px; */
+	width: 590px;
+	background-color: black;
+	bottom: 0px;
+	color: white;
+	border: none;
+	border-right: 0.5px solid #2f3336;
+	margin-left: 351px;
+	border-left: 0.5px solid #2f3336;
+	overflow: scroll;
+}
+.explore-search-input {
+	background-image: url(/icons/search8.svg);
+	background-position: 13px center;
+	background-repeat: no-repeat;
+	background-size: 15px;
+	padding-left: 35px;
+	height: 41px;
+	border: 1px solid #2f3336;
+	border-radius: 25px;
+	background-color: black;
+	width: 450px;
+	margin-bottom: 0px;
+	/* margin-top: -40px; */
+	margin-left: 20px;
+}
+.explore-search-input::placeholder {
+	font-size: 14px;
+	font-family: Arial;
+}
+.explore-input-container {
+	border: none;
+	height: 13%;
+	border-bottom: 1px solid #2f3336;
+	/* position: fixed; */
+	position: sticky;
+	z-index: 100;
+	background-color: transparent;
+	width: 100%;
+	position: fixed;
+}
+.explore-header-text {
+	background-color: transparent;
+	font-size: 15px;
+	font-weight: bold;
+	color: gray;
+	padding-top: 15px;
+	padding-left: 31px;
+	padding-right: 31px;
+	padding-bottom: 15px;
+	cursor: pointer;
+}
+.explore-header-text:hover {
+	background-color: #363536;
+}
+.settings-icon-container .settings-icon-text {
+	position: absolute;
+	background-color: #4a5b6b;
+	bottom: -21px;
+	font-size: 11px;
+	font-family: Arial;
+	padding: 3px 3px;
+	border-radius: 2px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+	margin-right: 2px;
+}
+.settings-icon-container {
+	display: flex;
+	justify-content: center;
+	/* gap: 4px; */
+	position: relative;
+}
+.settings-icon-container:hover .settings-icon-text {
+	opacity: 1;
+}
+.settings-icon {
+	cursor: pointer;
+	padding: 7px;
+	border-radius: 17px;
+}
+.settings-icon:hover {
+	background-color: #23221f;
+}
+.explore-second-part {
+	background-image: url(/thumbnails/show-image4.jpeg);
+	background-repeat: no-repeat;
+	background-size: 100%;
+	width: 100%;
+	height: 40%;
+	margin-top: 13%;
+	/* border-top: 1px solid gray; */
+
+	/* padding-top: 30px; */
+}
+
+/* .bg-text {
+
+	margin-top: ;
+} */

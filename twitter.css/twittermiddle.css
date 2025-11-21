@@ -1,0 +1,132 @@
+.middle-section {
+	/* position: fixed; */
+	/* top: 0px; */
+	width: 590px;
+	background-color: black;
+	/* bottom: 0px; */
+	color: white;
+	border: none;
+	border-right: 0.5px solid #2f3336;
+	margin-left: 351px;
+	border-left: 0.5px solid #2f3336;
+	overflow: scroll;
+}
+
+.middle-section-header {
+	width: 295px;
+	background-color: black;
+	height: 55px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	border-left: 0.5px solid #2f3336;
+	border-right: 0.5px solid #2f3336;
+}
+.middle-section-header:hover {
+	background-color: #181818;
+}
+.second-part-icon {
+	height: 20px;
+	margin-top: 35px;
+	margin-right: 14px;
+	cursor: pointer;
+}
+.second-part {
+	width: 100%;
+	height: 100px;
+	padding-top: 20px;
+	margin-top: 55px;
+}
+.absolute-container {
+	position: relative;
+	justify-content: center;
+	padding-top: 0px;
+}
+.absolute-container .absolute-text {
+	position: absolute;
+	background-color: #4a5b6b;
+	bottom: -24px;
+	left: -5px;
+	font-size: 11px;
+	font-family: Arial;
+	padding: 3px 3px;
+	border-radius: 2px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+}
+.absolute-container:hover .absolute-text {
+	opacity: 1;
+}
+.third-part {
+	width: 100%;
+	height: 380px;
+	border-bottom: 1px solid #2f3336;
+	cursor: pointer;
+}
+.middle-icons-container {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin-right: 72px;
+	position: relative;
+}
+.middle-icons-text {
+	font-size: 14px;
+	color: gray;
+	font-family: Arial;
+}
+.book3-icon {
+	margin-right: 10px;
+}
+.middle-icons-container .third-absolute-text {
+	position: absolute;
+	background-color: #4a5b6b;
+	bottom: -24px;
+	left: -5px;
+	font-size: 11px;
+	font-family: Arial;
+	padding: 3px 3px;
+	border-radius: 2px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+}
+.middle-icons-container:hover .third-absolute-text {
+	opacity: 1;
+}
+.fourth-part {
+	width: 100%;
+	height: 270px;
+	border-bottom: 1px solid #2f3336;
+	cursor: pointer;
+	/* background-color: red; */
+}
+.more-container .more-text {
+	position: absolute;
+	background-color: #4a5b6b;
+	bottom: -24px;
+	font-size: 11px;
+	font-family: Arial;
+	padding: 3px 3px;
+	border-radius: 2px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s;
+}
+.more-container {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	position: relative;
+}
+.more-container:hover .more-text {
+	opacity: 1;
+}
+.fifth-part {
+	width: 100%;
+	height: 555px;
+	border-bottom: 1px solid #2f3336;
+	cursor: pointer;
+}

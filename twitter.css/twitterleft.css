@@ -1,0 +1,178 @@
+.left-section {
+	position: fixed;
+	top: 0px;
+	width: 360px;
+	background-color: black;
+	bottom: 0px;
+	left: 0px;
+	color: white;
+	padding-top: 15px;
+	border: none;
+	border-right: 0.5px solid #2f3336;
+}
+.twitter-logo {
+	height: 29px;
+	margin-left: 91px;
+	padding: 9px 11px 9px 11px;
+	border-radius: 22px;
+	margin-top: -5px;
+	margin-bottom: 4px;
+	cursor: pointer;
+}
+.twitter-logo:hover {
+	background-color: #181818;
+	height: 29px;
+}
+.icon {
+	height: 26px;
+}
+.icons-container {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 135px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-text-home {
+	font-size: 20px;
+	font-weight: bold;
+}
+.icons-text {
+	font-size: 20px;
+}
+.icons-second:hover {
+	background-color: #181818;
+}
+.icons-container2 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 120px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container3 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 82px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container4 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 100px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container5 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 94px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container6 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 79px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container7 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 117px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container8 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 82px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container9 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 135px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
+.icons-container10 {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-left: 90px;
+	cursor: pointer;
+	padding-top: 12px;
+	padding-bottom: 12px;
+	margin-right: 135px;
+	padding-left: 10px;
+	border-radius: 25px;
+	white-space: nowrap;
+	margin-bottom: 4px;
+}
